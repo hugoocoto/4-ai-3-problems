@@ -1,0 +1,13 @@
+# Only sources are tracked; PDFs are built by CI and published as releases.
+*
+!*/
+!*.typ
+!*.bib
+!.gitignore
+!README.md
+!.github/workflows/*.yml
+!reports/*/data/*.json
+!scripts/*.sh
+!screenshots/*.png
+!problems/*/statement.md
+!problems/*/samples/*

@@ -1,0 +1,50 @@
+name: Papers
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "reports/**"
+      - "book/**"
+      - "scripts/build.sh"
+      - ".github/workflows/papers.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  TYPST_VERSION: "0.15.1"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # The IEEE template uses TeX Gyre fonts; poppler-utils merges the book.
+      - name: Install fonts and PDF tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fonts-texgyre poppler-utils
+
+      - name: Install Typst
+        run: |
+          curl -fsSL "https://github.com/typst/typst/releases/download/v${TYPST_VERSION}/typst-x86_64-unknown-linux-musl.tar.xz" \
+            | sudo tar -xJ --strip-components=1 -C /usr/local/bin typst-x86_64-unknown-linux-musl/typst
+          typst --version
+
+      # Each reports/<name>/main.typ becomes <name>.pdf, plus the combined book.
+      - name: Build papers and book
+        run: scripts/build.sh dist
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="papers-${{ github.run_number }}"
+          gh release create "$tag" dist/*.pdf \
+            --target "${{ github.sha }}" \
+            --title "Papers #${{ github.run_number }}" \
+            --notes "PDFs built from ${{ github.sha }}." \
+            --latest

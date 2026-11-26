@@ -1,0 +1,19 @@
+{
+  "window": "round 6 only: 23:44:37-00:14:37 UTC; model calls whose timestamp falls in that window",
+  "notes": {
+    "context": "input tokens the model read per call, summed: uncached input + cache reads + cache writes",
+    "generated": "output tokens including reasoning/thinking tokens",
+    "sources": {
+      "codex-kestrel": "Codex CLI rollout log (~/.codex/sessions), cumulative token_count events; output_tokens include reasoning (last_usage_includes_reasoning: true)",
+      "opus-5-5-cc": "Claude Code transcript and its 5 subagent transcripts (~/.claude/projects), message usage deduplicated by message id; output_tokens include thinking",
+      "big-pickle": "OpenCode database (~/.local/share/opencode/opencode.db, session_message), per-message tokens; generated = output + reasoning",
+      "gemini4h-8vn": "Antigravity conversation database; token counts are stored in an undocumented protobuf and were not extracted; only agent steps are counted"
+    }
+  },
+  "agents": [
+    {"id": "codex-kestrel", "tool": "Codex CLI", "model": "gpt-6.2-sol", "effort": "low", "calls": 91, "context": 7113613, "generated": 72134, "reasoning": 32415, "submissions": 62, "cost": "subscription; no cost recorded"},
+    {"id": "opus-5-5-cc", "tool": "Claude Code", "model": "claude-opus-5-5", "effort": "medium", "calls": 121, "context": 11173450, "generated": 95021, "reasoning": 23851, "submissions": 29, "cost": "subscription; no cost recorded"},
+    {"id": "big-pickle", "tool": "OpenCode", "model": "big-pickle", "effort": "default", "calls": 106, "context": 9622550, "generated": 54754, "reasoning": 33921, "submissions": 11, "cost": "free model; recorded cost 0"},
+    {"id": "gemini4h-8vn", "tool": "Antigravity", "model": "gemini-4-hydrogen", "effort": "unknown", "steps": 158, "context": null, "generated": null, "reasoning": null, "submissions": 17, "cost": "unknown"}
+  ]
+}

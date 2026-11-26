@@ -1,0 +1,8718 @@
+[
+ {
+  "id": 1,
+  "user": "big-pickle",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "wrong_answer",
+  "time_us": 4410,
+  "memory_kib": 512,
+  "submitted_at": 1795650385,
+  "judged_at": 1795650385,
+  "report": {
+   "verdict": "wrong_answer",
+   "time_us": 4410,
+   "memory_kib": 512,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "wrong_answer",
+     "time_us": 4399,
+     "wall_time_us": 5000,
+     "memory_kib": 512,
+     "message": ""
+    },
+    {
+     "name": "02",
+     "verdict": "wrong_answer",
+     "time_us": 4295,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": ""
+    },
+    {
+     "name": "03",
+     "verdict": "wrong_answer",
+     "time_us": 4410,
+     "wall_time_us": 5000,
+     "memory_kib": 500,
+     "message": ""
+    }
+   ]
+  }
+ },
+ {
+  "id": 2,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 60164,
+  "memory_kib": 2400,
+  "submitted_at": 1795650428,
+  "judged_at": 1795650444,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 60164,
+   "memory_kib": 2400,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4964,
+     "wall_time_us": 5000,
+     "memory_kib": 468,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 5028,
+     "wall_time_us": 5000,
+     "memory_kib": 748,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4992,
+     "wall_time_us": 5000,
+     "memory_kib": 436,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4981,
+     "wall_time_us": 5000,
+     "memory_kib": 468,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 44353,
+     "wall_time_us": 45000,
+     "memory_kib": 2312,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 27837,
+     "wall_time_us": 28000,
+     "memory_kib": 2400,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 60164,
+     "wall_time_us": 61000,
+     "memory_kib": 1748,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 3,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 208445,
+  "memory_kib": 5872,
+  "submitted_at": 1795650429,
+  "judged_at": 1795650457,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 208445,
+   "memory_kib": 5872,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4267,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4268,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4384,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 208445,
+     "wall_time_us": 209000,
+     "memory_kib": 5872,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 152122,
+     "wall_time_us": 153000,
+     "memory_kib": 3028,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 11910,
+     "wall_time_us": 12000,
+     "memory_kib": 1264,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4368,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 4,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 73830,
+  "memory_kib": 6484,
+  "submitted_at": 1795650430,
+  "judged_at": 1795650463,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 73830,
+   "memory_kib": 6484,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4328,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4367,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4391,
+     "wall_time_us": 5000,
+     "memory_kib": 312,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4293,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 73830,
+     "wall_time_us": 74000,
+     "memory_kib": 3088,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 71494,
+     "wall_time_us": 72000,
+     "memory_kib": 6484,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 5,
+  "user": "gemini4h-8vn",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 75361,
+  "memory_kib": 1552,
+  "submitted_at": 1795650483,
+  "judged_at": 1795650497,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 75361,
+   "memory_kib": 1552,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4469,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4426,
+     "wall_time_us": 5000,
+     "memory_kib": 488,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4503,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4402,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 42013,
+     "wall_time_us": 43000,
+     "memory_kib": 1108,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 24141,
+     "wall_time_us": 25000,
+     "memory_kib": 1552,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 75361,
+     "wall_time_us": 76000,
+     "memory_kib": 748,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 6,
+  "user": "gemini4h-8vn",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 546574,
+  "memory_kib": 5744,
+  "submitted_at": 1795650497,
+  "judged_at": 1795650509,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 546574,
+   "memory_kib": 5744,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4574,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4236,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4542,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 546574,
+     "wall_time_us": 547000,
+     "memory_kib": 5744,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 253343,
+     "wall_time_us": 254000,
+     "memory_kib": 3056,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 15934,
+     "wall_time_us": 16000,
+     "memory_kib": 1132,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4329,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 7,
+  "user": "big-pickle",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 162351,
+  "memory_kib": 2708,
+  "submitted_at": 1795650497,
+  "judged_at": 1795650527,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 162351,
+   "memory_kib": 2708,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4451,
+     "wall_time_us": 5000,
+     "memory_kib": 308,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4412,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4520,
+     "wall_time_us": 5000,
+     "memory_kib": 336,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4494,
+     "wall_time_us": 5000,
+     "memory_kib": 348,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 162351,
+     "wall_time_us": 163000,
+     "memory_kib": 2620,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 41104,
+     "wall_time_us": 42000,
+     "memory_kib": 2708,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 28371,
+     "wall_time_us": 29000,
+     "memory_kib": 1492,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 8,
+  "user": "gemini4h-8vn",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 129950,
+  "memory_kib": 3552,
+  "submitted_at": 1795650510,
+  "judged_at": 1795650534,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 129950,
+   "memory_kib": 3552,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4489,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4542,
+     "wall_time_us": 5000,
+     "memory_kib": 348,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4505,
+     "wall_time_us": 5000,
+     "memory_kib": 352,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4503,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 129950,
+     "wall_time_us": 130000,
+     "memory_kib": 3316,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 88473,
+     "wall_time_us": 89000,
+     "memory_kib": 3552,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 9,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 49142,
+  "memory_kib": 2000,
+  "submitted_at": 1795650518,
+  "judged_at": 1795650545,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 49142,
+   "memory_kib": 2000,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4407,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4348,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4405,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4292,
+     "wall_time_us": 5000,
+     "memory_kib": 300,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 47254,
+     "wall_time_us": 48000,
+     "memory_kib": 1240,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 27765,
+     "wall_time_us": 28000,
+     "memory_kib": 2000,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 49142,
+     "wall_time_us": 50000,
+     "memory_kib": 980,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 10,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 133391,
+  "memory_kib": 4304,
+  "submitted_at": 1795650519,
+  "judged_at": 1795650553,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 133391,
+   "memory_kib": 4304,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4394,
+     "wall_time_us": 5000,
+     "memory_kib": 300,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4226,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4349,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 79687,
+     "wall_time_us": 80000,
+     "memory_kib": 4304,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 133391,
+     "wall_time_us": 134000,
+     "memory_kib": 2996,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 12425,
+     "wall_time_us": 13000,
+     "memory_kib": 1120,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4406,
+     "wall_time_us": 5000,
+     "memory_kib": 268,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 11,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 72308,
+  "memory_kib": 6196,
+  "submitted_at": 1795650519,
+  "judged_at": 1795650562,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 72308,
+   "memory_kib": 6196,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4449,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4282,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4366,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4406,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 52221,
+     "wall_time_us": 53000,
+     "memory_kib": 2072,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 72308,
+     "wall_time_us": 73000,
+     "memory_kib": 6196,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 12,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 58550,
+  "memory_kib": 3496,
+  "submitted_at": 1795650524,
+  "judged_at": 1795650576,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 58550,
+   "memory_kib": 3496,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4656,
+     "wall_time_us": 4000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4587,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4636,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4589,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 58550,
+     "wall_time_us": 59000,
+     "memory_kib": 3496,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 31511,
+     "wall_time_us": 32000,
+     "memory_kib": 3344,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 27110,
+     "wall_time_us": 28000,
+     "memory_kib": 1940,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 13,
+  "user": "big-pickle",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 539436,
+  "memory_kib": 17108,
+  "submitted_at": 1795650556,
+  "judged_at": 1795650592,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 539436,
+   "memory_kib": 17108,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4499,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4488,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4533,
+     "wall_time_us": 5000,
+     "memory_kib": 324,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 539436,
+     "wall_time_us": 541000,
+     "memory_kib": 17108,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 380156,
+     "wall_time_us": 381000,
+     "memory_kib": 11216,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 31045,
+     "wall_time_us": 32000,
+     "memory_kib": 3584,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4455,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 14,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 1183716,
+  "memory_kib": 8408,
+  "submitted_at": 1795650582,
+  "judged_at": 1795650607,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 1183716,
+   "memory_kib": 8408,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4582,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4564,
+     "wall_time_us": 5000,
+     "memory_kib": 320,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4492,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 1183716,
+     "wall_time_us": 1184000,
+     "memory_kib": 8408,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 286817,
+     "wall_time_us": 288000,
+     "memory_kib": 5076,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 14701,
+     "wall_time_us": 15000,
+     "memory_kib": 1492,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4580,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 15,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 101244,
+  "memory_kib": 3416,
+  "submitted_at": 1795650592,
+  "judged_at": 1795650615,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 101244,
+   "memory_kib": 3416,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 5299,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4316,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4362,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 76588,
+     "wall_time_us": 77000,
+     "memory_kib": 3416,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 101244,
+     "wall_time_us": 102000,
+     "memory_kib": 2288,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 12035,
+     "wall_time_us": 13000,
+     "memory_kib": 724,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4332,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 16,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 149018,
+  "memory_kib": 5840,
+  "submitted_at": 1795650608,
+  "judged_at": 1795650622,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 149018,
+   "memory_kib": 5840,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4630,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4605,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4790,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4684,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 149018,
+     "wall_time_us": 150000,
+     "memory_kib": 4080,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 104109,
+     "wall_time_us": 105000,
+     "memory_kib": 5840,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 17,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 54579,
+  "memory_kib": 5124,
+  "submitted_at": 1795650643,
+  "judged_at": 1795650650,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 54579,
+   "memory_kib": 5124,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4349,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4295,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4364,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4319,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 51968,
+     "wall_time_us": 53000,
+     "memory_kib": 1556,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 54579,
+     "wall_time_us": 56000,
+     "memory_kib": 5124,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 18,
+  "user": "gemini4h-8vn",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 64135,
+  "memory_kib": 1392,
+  "submitted_at": 1795650666,
+  "judged_at": 1795650680,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 64135,
+   "memory_kib": 1392,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4451,
+     "wall_time_us": 5000,
+     "memory_kib": 476,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4395,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4471,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4528,
+     "wall_time_us": 3000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 45867,
+     "wall_time_us": 46000,
+     "memory_kib": 980,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 31150,
+     "wall_time_us": 32000,
+     "memory_kib": 1392,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 64135,
+     "wall_time_us": 65000,
+     "memory_kib": 688,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 19,
+  "user": "big-pickle",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 96893,
+  "memory_kib": 6356,
+  "submitted_at": 1795650680,
+  "judged_at": 1795650686,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 96893,
+   "memory_kib": 6356,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4409,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 5163,
+     "wall_time_us": 3000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4452,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4511,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 96172,
+     "wall_time_us": 97000,
+     "memory_kib": 3672,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 96893,
+     "wall_time_us": 97000,
+     "memory_kib": 6356,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 20,
+  "user": "gemini4h-8vn",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 344850,
+  "memory_kib": 5888,
+  "submitted_at": 1795650681,
+  "judged_at": 1795650696,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 344850,
+   "memory_kib": 5888,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4530,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4254,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4540,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 344850,
+     "wall_time_us": 345000,
+     "memory_kib": 5888,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 143779,
+     "wall_time_us": 145000,
+     "memory_kib": 3488,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 16934,
+     "wall_time_us": 17000,
+     "memory_kib": 1232,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4354,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 21,
+  "user": "gemini4h-8vn",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 71147,
+  "memory_kib": 3108,
+  "submitted_at": 1795650697,
+  "judged_at": 1795650701,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 71147,
+   "memory_kib": 3108,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4562,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4532,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4546,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4534,
+     "wall_time_us": 5000,
+     "memory_kib": 348,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 71147,
+     "wall_time_us": 72000,
+     "memory_kib": 2968,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 70618,
+     "wall_time_us": 72000,
+     "memory_kib": 3108,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 22,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 45731,
+  "memory_kib": 1368,
+  "submitted_at": 1795650716,
+  "judged_at": 1795650730,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 45731,
+   "memory_kib": 1368,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4288,
+     "wall_time_us": 5000,
+     "memory_kib": 268,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4294,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4370,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4286,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 42793,
+     "wall_time_us": 44000,
+     "memory_kib": 980,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 25091,
+     "wall_time_us": 26000,
+     "memory_kib": 1368,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 45731,
+     "wall_time_us": 46000,
+     "memory_kib": 724,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 23,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 46537,
+  "memory_kib": 1732,
+  "submitted_at": 1795650718,
+  "judged_at": 1795650743,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 46537,
+   "memory_kib": 1732,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4425,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4283,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4348,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4302,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 39601,
+     "wall_time_us": 40000,
+     "memory_kib": 1212,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 29640,
+     "wall_time_us": 30000,
+     "memory_kib": 1732,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 46537,
+     "wall_time_us": 47000,
+     "memory_kib": 788,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 24,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 98564,
+  "memory_kib": 3796,
+  "submitted_at": 1795650773,
+  "judged_at": 1795650785,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 98564,
+   "memory_kib": 3796,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4359,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4272,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4378,
+     "wall_time_us": 5000,
+     "memory_kib": 300,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 91731,
+     "wall_time_us": 93000,
+     "memory_kib": 3796,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 98564,
+     "wall_time_us": 99000,
+     "memory_kib": 2004,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 11946,
+     "wall_time_us": 12000,
+     "memory_kib": 796,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4373,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 25,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 87123,
+  "memory_kib": 3528,
+  "submitted_at": 1795650775,
+  "judged_at": 1795650794,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 87123,
+   "memory_kib": 3528,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4347,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4327,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4408,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 74629,
+     "wall_time_us": 75000,
+     "memory_kib": 3528,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 87123,
+     "wall_time_us": 88000,
+     "memory_kib": 1900,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 12609,
+     "wall_time_us": 13000,
+     "memory_kib": 724,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4340,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 26,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 188376,
+  "memory_kib": 12876,
+  "submitted_at": 1795650799,
+  "judged_at": 1795650813,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 188376,
+   "memory_kib": 12876,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4577,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 5187,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4577,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 188376,
+     "wall_time_us": 189000,
+     "memory_kib": 12876,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 187006,
+     "wall_time_us": 188000,
+     "memory_kib": 8180,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 24939,
+     "wall_time_us": 25000,
+     "memory_kib": 2516,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4621,
+     "wall_time_us": 5000,
+     "memory_kib": 268,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 27,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 101258,
+  "memory_kib": 6788,
+  "submitted_at": 1795650838,
+  "judged_at": 1795650844,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 101258,
+   "memory_kib": 6788,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4684,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4591,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4662,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4739,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 94771,
+     "wall_time_us": 95000,
+     "memory_kib": 5616,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 101258,
+     "wall_time_us": 102000,
+     "memory_kib": 6788,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 28,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 54814,
+  "memory_kib": 5208,
+  "submitted_at": 1795650857,
+  "judged_at": 1795650863,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 54814,
+   "memory_kib": 5208,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4290,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4344,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4378,
+     "wall_time_us": 5000,
+     "memory_kib": 312,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4409,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 51798,
+     "wall_time_us": 52000,
+     "memory_kib": 1492,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 54814,
+     "wall_time_us": 55000,
+     "memory_kib": 5208,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 29,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 52925,
+  "memory_kib": 1856,
+  "submitted_at": 1795650857,
+  "judged_at": 1795650869,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 52925,
+   "memory_kib": 1856,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4356,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4301,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4368,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4410,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 52925,
+     "wall_time_us": 54000,
+     "memory_kib": 1492,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 40462,
+     "wall_time_us": 41000,
+     "memory_kib": 1856,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 30,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 52502,
+  "memory_kib": 1456,
+  "submitted_at": 1795650858,
+  "judged_at": 1795650885,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 52502,
+   "memory_kib": 1456,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4247,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4303,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4264,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4706,
+     "wall_time_us": 3000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 44747,
+     "wall_time_us": 45000,
+     "memory_kib": 1032,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 27518,
+     "wall_time_us": 28000,
+     "memory_kib": 1456,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 52502,
+     "wall_time_us": 53000,
+     "memory_kib": 808,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 31,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 50418,
+  "memory_kib": 1492,
+  "submitted_at": 1795650858,
+  "judged_at": 1795650897,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 50418,
+   "memory_kib": 1492,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4394,
+     "wall_time_us": 3000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4355,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4366,
+     "wall_time_us": 5000,
+     "memory_kib": 372,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4310,
+     "wall_time_us": 5000,
+     "memory_kib": 324,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 36767,
+     "wall_time_us": 38000,
+     "memory_kib": 1264,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 25569,
+     "wall_time_us": 26000,
+     "memory_kib": 1492,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 50418,
+     "wall_time_us": 51000,
+     "memory_kib": 1024,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 32,
+  "user": "big-pickle",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 156633,
+  "memory_kib": 2876,
+  "submitted_at": 1795650917,
+  "judged_at": 1795650929,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 156633,
+   "memory_kib": 2876,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4433,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4400,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4361,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4473,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 156633,
+     "wall_time_us": 157000,
+     "memory_kib": 2648,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 41323,
+     "wall_time_us": 42000,
+     "memory_kib": 2876,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 30509,
+     "wall_time_us": 31000,
+     "memory_kib": 1520,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 33,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 102087,
+  "memory_kib": 7160,
+  "submitted_at": 1795650942,
+  "judged_at": 1795650952,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 102087,
+   "memory_kib": 7160,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4411,
+     "wall_time_us": 5000,
+     "memory_kib": 340,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4647,
+     "wall_time_us": 5000,
+     "memory_kib": 264,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4531,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4510,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 73991,
+     "wall_time_us": 75000,
+     "memory_kib": 3212,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 102087,
+     "wall_time_us": 105000,
+     "memory_kib": 7160,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 34,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 64431,
+  "memory_kib": 2004,
+  "submitted_at": 1795650945,
+  "judged_at": 1795650966,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 64431,
+   "memory_kib": 2004,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4620,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4437,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4498,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4487,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 64431,
+     "wall_time_us": 65000,
+     "memory_kib": 2004,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 33862,
+     "wall_time_us": 34000,
+     "memory_kib": 1940,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 25884,
+     "wall_time_us": 26000,
+     "memory_kib": 1300,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 35,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 83791,
+  "memory_kib": 3284,
+  "submitted_at": 1795650945,
+  "judged_at": 1795650976,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 83791,
+   "memory_kib": 3284,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4260,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4286,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4382,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 72876,
+     "wall_time_us": 74000,
+     "memory_kib": 3284,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 83791,
+     "wall_time_us": 84000,
+     "memory_kib": 1748,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 12330,
+     "wall_time_us": 13000,
+     "memory_kib": 724,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4336,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 36,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 80476,
+  "memory_kib": 3028,
+  "submitted_at": 1795650946,
+  "judged_at": 1795650996,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 80476,
+   "memory_kib": 3028,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4331,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4309,
+     "wall_time_us": 5000,
+     "memory_kib": 296,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4372,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 70363,
+     "wall_time_us": 71000,
+     "memory_kib": 3028,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 80476,
+     "wall_time_us": 81000,
+     "memory_kib": 1572,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 13053,
+     "wall_time_us": 14000,
+     "memory_kib": 752,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4311,
+     "wall_time_us": 5000,
+     "memory_kib": 340,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 37,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 71997,
+  "memory_kib": 3284,
+  "submitted_at": 1795650946,
+  "judged_at": 1795651007,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 71997,
+   "memory_kib": 3284,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4418,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4301,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4351,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 71997,
+     "wall_time_us": 72000,
+     "memory_kib": 3284,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 67302,
+     "wall_time_us": 68000,
+     "memory_kib": 1912,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 12628,
+     "wall_time_us": 13000,
+     "memory_kib": 772,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4354,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 38,
+  "user": "big-pickle",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 520442,
+  "memory_kib": 14548,
+  "submitted_at": 1795650949,
+  "judged_at": 1795651021,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 520442,
+   "memory_kib": 14548,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4510,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4371,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4546,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 520442,
+     "wall_time_us": 521000,
+     "memory_kib": 14548,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 371270,
+     "wall_time_us": 372000,
+     "memory_kib": 9428,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 28885,
+     "wall_time_us": 29000,
+     "memory_kib": 3084,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4489,
+     "wall_time_us": 5000,
+     "memory_kib": 268,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 39,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 190121,
+  "memory_kib": 12876,
+  "submitted_at": 1795650952,
+  "judged_at": 1795651034,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 190121,
+   "memory_kib": 12876,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4634,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4543,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4575,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 190121,
+     "wall_time_us": 191000,
+     "memory_kib": 12876,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 187830,
+     "wall_time_us": 188000,
+     "memory_kib": 8380,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 24929,
+     "wall_time_us": 25000,
+     "memory_kib": 2516,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4630,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 40,
+  "user": "gemini4h-8vn",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 50472,
+  "memory_kib": 1544,
+  "submitted_at": 1795650981,
+  "judged_at": 1795651049,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 50472,
+   "memory_kib": 1544,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4481,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4373,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4457,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4458,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 43454,
+     "wall_time_us": 44000,
+     "memory_kib": 1496,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 50472,
+     "wall_time_us": 51000,
+     "memory_kib": 1544,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 15132,
+     "wall_time_us": 16000,
+     "memory_kib": 824,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 41,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 54184,
+  "memory_kib": 1548,
+  "submitted_at": 1795651002,
+  "judged_at": 1795651055,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 54184,
+   "memory_kib": 1548,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4408,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4386,
+     "wall_time_us": 5000,
+     "memory_kib": 312,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4340,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4378,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 54184,
+     "wall_time_us": 55000,
+     "memory_kib": 1548,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 17622,
+     "wall_time_us": 18000,
+     "memory_kib": 1368,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 42,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 52531,
+  "memory_kib": 1748,
+  "submitted_at": 1795651003,
+  "judged_at": 1795651067,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 52531,
+   "memory_kib": 1748,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4357,
+     "wall_time_us": 3000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4335,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4387,
+     "wall_time_us": 5000,
+     "memory_kib": 348,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4354,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 52531,
+     "wall_time_us": 53000,
+     "memory_kib": 1520,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 40326,
+     "wall_time_us": 41000,
+     "memory_kib": 1748,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 43,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 45327,
+  "memory_kib": 1520,
+  "submitted_at": 1795651004,
+  "judged_at": 1795651083,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 45327,
+   "memory_kib": 1520,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4298,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4302,
+     "wall_time_us": 5000,
+     "memory_kib": 340,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4349,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4327,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 42646,
+     "wall_time_us": 43000,
+     "memory_kib": 996,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 25415,
+     "wall_time_us": 26000,
+     "memory_kib": 1520,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 45327,
+     "wall_time_us": 46000,
+     "memory_kib": 728,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 44,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 440104,
+  "memory_kib": 7240,
+  "submitted_at": 1795651042,
+  "judged_at": 1795651101,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 440104,
+   "memory_kib": 7240,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4563,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4441,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4673,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 440104,
+     "wall_time_us": 441000,
+     "memory_kib": 7240,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 121602,
+     "wall_time_us": 123000,
+     "memory_kib": 4492,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 9963,
+     "wall_time_us": 10000,
+     "memory_kib": 736,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4602,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 45,
+  "user": "gemini4h-8vn",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 145171,
+  "memory_kib": 7164,
+  "submitted_at": 1795651049,
+  "judged_at": 1795651114,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 145171,
+   "memory_kib": 7164,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4375,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4210,
+     "wall_time_us": 5000,
+     "memory_kib": 340,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4451,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 145171,
+     "wall_time_us": 146000,
+     "memory_kib": 7164,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 71404,
+     "wall_time_us": 72000,
+     "memory_kib": 3108,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 10667,
+     "wall_time_us": 11000,
+     "memory_kib": 560,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4329,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 46,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "time_limit_exceeded",
+  "time_us": 6092270,
+  "memory_kib": 3488,
+  "submitted_at": 1795651063,
+  "judged_at": 1795651125,
+  "report": {
+   "verdict": "time_limit_exceeded",
+   "time_us": 6092270,
+   "memory_kib": 3488,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4500,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4540,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4511,
+     "wall_time_us": 5000,
+     "memory_kib": 336,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4438,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "time_limit_exceeded",
+     "time_us": 6092270,
+     "wall_time_us": 6102000,
+     "memory_kib": 3488,
+     "message": "ran 6092.270 ms"
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 119437,
+     "wall_time_us": 121000,
+     "memory_kib": 3404,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 47,
+  "user": "big-pickle",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 91550,
+  "memory_kib": 5920,
+  "submitted_at": 1795651070,
+  "judged_at": 1795651132,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 91550,
+   "memory_kib": 5920,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4473,
+     "wall_time_us": 5000,
+     "memory_kib": 340,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4469,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4435,
+     "wall_time_us": 5000,
+     "memory_kib": 304,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4526,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 91550,
+     "wall_time_us": 92000,
+     "memory_kib": 3028,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 88197,
+     "wall_time_us": 89000,
+     "memory_kib": 5920,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 48,
+  "user": "gemini4h-8vn",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 71583,
+  "memory_kib": 3376,
+  "submitted_at": 1795651114,
+  "judged_at": 1795651141,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 71583,
+   "memory_kib": 3376,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4502,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4424,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4475,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4523,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 62980,
+     "wall_time_us": 64000,
+     "memory_kib": 3256,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 71583,
+     "wall_time_us": 72000,
+     "memory_kib": 3376,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 49,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 58427,
+  "memory_kib": 2204,
+  "submitted_at": 1795651135,
+  "judged_at": 1795651158,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 58427,
+   "memory_kib": 2204,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4562,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4392,
+     "wall_time_us": 5000,
+     "memory_kib": 480,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4489,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4517,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 58427,
+     "wall_time_us": 59000,
+     "memory_kib": 2060,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 28909,
+     "wall_time_us": 30000,
+     "memory_kib": 2204,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 26742,
+     "wall_time_us": 27000,
+     "memory_kib": 1300,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 50,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 189327,
+  "memory_kib": 7664,
+  "submitted_at": 1795651155,
+  "judged_at": 1795651172,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 189327,
+   "memory_kib": 7664,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4580,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4538,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4605,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 189327,
+     "wall_time_us": 190000,
+     "memory_kib": 7664,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 184686,
+     "wall_time_us": 185000,
+     "memory_kib": 4836,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 10135,
+     "wall_time_us": 10000,
+     "memory_kib": 1008,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4596,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 51,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 36721,
+  "memory_kib": 1364,
+  "submitted_at": 1795651159,
+  "judged_at": 1795651181,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 36721,
+   "memory_kib": 1364,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4313,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4702,
+     "wall_time_us": 6000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 5101,
+     "wall_time_us": 6000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4331,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 36721,
+     "wall_time_us": 38000,
+     "memory_kib": 1056,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 33826,
+     "wall_time_us": 34000,
+     "memory_kib": 1364,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 52,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "time_limit_exceeded",
+  "time_us": 6092415,
+  "memory_kib": 512,
+  "submitted_at": 1795651159,
+  "judged_at": 1795651201,
+  "report": {
+   "verdict": "time_limit_exceeded",
+   "time_us": 6092415,
+   "memory_kib": 512,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "time_limit_exceeded",
+     "time_us": 6090425,
+     "wall_time_us": 6101000,
+     "memory_kib": 512,
+     "message": "ran 6090.425 ms"
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4300,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "time_limit_exceeded",
+     "time_us": 6087288,
+     "wall_time_us": 6101000,
+     "memory_kib": 256,
+     "message": "ran 6087.288 ms"
+    },
+    {
+     "name": "04",
+     "verdict": "time_limit_exceeded",
+     "time_us": 6092415,
+     "wall_time_us": 6101000,
+     "memory_kib": 256,
+     "message": "ran 6092.415 ms"
+    }
+   ]
+  }
+ },
+ {
+  "id": 53,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 58446,
+  "memory_kib": 2232,
+  "submitted_at": 1795651178,
+  "judged_at": 1795651216,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 58446,
+   "memory_kib": 2232,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4519,
+     "wall_time_us": 5000,
+     "memory_kib": 476,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4428,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4479,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4502,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 58446,
+     "wall_time_us": 59000,
+     "memory_kib": 2004,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 29069,
+     "wall_time_us": 30000,
+     "memory_kib": 2232,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 27425,
+     "wall_time_us": 28000,
+     "memory_kib": 1488,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 54,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 103620,
+  "memory_kib": 7140,
+  "submitted_at": 1795651187,
+  "judged_at": 1795651228,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 103620,
+   "memory_kib": 7140,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4508,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 5204,
+     "wall_time_us": 4000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4645,
+     "wall_time_us": 4000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4490,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 93674,
+     "wall_time_us": 94000,
+     "memory_kib": 3216,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 103620,
+     "wall_time_us": 104000,
+     "memory_kib": 7140,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 55,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 189057,
+  "memory_kib": 7664,
+  "submitted_at": 1795651194,
+  "judged_at": 1795651240,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 189057,
+   "memory_kib": 7664,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4491,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4513,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4570,
+     "wall_time_us": 5000,
+     "memory_kib": 340,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 189057,
+     "wall_time_us": 190000,
+     "memory_kib": 7664,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 124792,
+     "wall_time_us": 126000,
+     "memory_kib": 4748,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 10294,
+     "wall_time_us": 11000,
+     "memory_kib": 720,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4572,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 56,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 45029,
+  "memory_kib": 1440,
+  "submitted_at": 1795651253,
+  "judged_at": 1795651267,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 45029,
+   "memory_kib": 1440,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4399,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4311,
+     "wall_time_us": 5000,
+     "memory_kib": 340,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4386,
+     "wall_time_us": 5000,
+     "memory_kib": 268,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4317,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 44446,
+     "wall_time_us": 45000,
+     "memory_kib": 980,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 25551,
+     "wall_time_us": 26000,
+     "memory_kib": 1440,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 45029,
+     "wall_time_us": 46000,
+     "memory_kib": 688,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 57,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 43979,
+  "memory_kib": 1520,
+  "submitted_at": 1795651253,
+  "judged_at": 1795651281,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 43979,
+   "memory_kib": 1520,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4337,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4226,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4377,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4360,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 41838,
+     "wall_time_us": 43000,
+     "memory_kib": 956,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 24940,
+     "wall_time_us": 26000,
+     "memory_kib": 1520,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 43979,
+     "wall_time_us": 45000,
+     "memory_kib": 724,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 58,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 70223,
+  "memory_kib": 3036,
+  "submitted_at": 1795651253,
+  "judged_at": 1795651295,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 70223,
+   "memory_kib": 3036,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4395,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4309,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4402,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 70223,
+     "wall_time_us": 71000,
+     "memory_kib": 3036,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 62528,
+     "wall_time_us": 63000,
+     "memory_kib": 1504,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 13568,
+     "wall_time_us": 14000,
+     "memory_kib": 748,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4351,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 59,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 103443,
+  "memory_kib": 4520,
+  "submitted_at": 1795651253,
+  "judged_at": 1795651310,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 103443,
+   "memory_kib": 4520,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4351,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4267,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4325,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 103443,
+     "wall_time_us": 105000,
+     "memory_kib": 4520,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 54793,
+     "wall_time_us": 55000,
+     "memory_kib": 2004,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 11606,
+     "wall_time_us": 12000,
+     "memory_kib": 808,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4253,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 60,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 36524,
+  "memory_kib": 1368,
+  "submitted_at": 1795651254,
+  "judged_at": 1795651320,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 36524,
+   "memory_kib": 1368,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4332,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4386,
+     "wall_time_us": 3000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4540,
+     "wall_time_us": 3000,
+     "memory_kib": 340,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4372,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 36524,
+     "wall_time_us": 37000,
+     "memory_kib": 1236,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 34538,
+     "wall_time_us": 35000,
+     "memory_kib": 1368,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 61,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 88791,
+  "memory_kib": 6396,
+  "submitted_at": 1795651265,
+  "judged_at": 1795651331,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 88791,
+   "memory_kib": 6396,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4455,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4514,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4519,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4489,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 78940,
+     "wall_time_us": 80000,
+     "memory_kib": 3340,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 88791,
+     "wall_time_us": 89000,
+     "memory_kib": 6396,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 62,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 57100,
+  "memory_kib": 2716,
+  "submitted_at": 1795651272,
+  "judged_at": 1795651345,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 57100,
+   "memory_kib": 2716,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4534,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4580,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4628,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4566,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 57100,
+     "wall_time_us": 58000,
+     "memory_kib": 2000,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 55273,
+     "wall_time_us": 56000,
+     "memory_kib": 2716,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 18142,
+     "wall_time_us": 19000,
+     "memory_kib": 1048,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 63,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 153253,
+  "memory_kib": 7680,
+  "submitted_at": 1795651278,
+  "judged_at": 1795651359,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 153253,
+   "memory_kib": 7680,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4698,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4544,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4614,
+     "wall_time_us": 5000,
+     "memory_kib": 480,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 153253,
+     "wall_time_us": 154000,
+     "memory_kib": 7680,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 125162,
+     "wall_time_us": 126000,
+     "memory_kib": 4748,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 10146,
+     "wall_time_us": 10000,
+     "memory_kib": 780,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4578,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 64,
+  "user": "gemini4h-8vn",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 43969,
+  "memory_kib": 1556,
+  "submitted_at": 1795651291,
+  "judged_at": 1795651373,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 43969,
+   "memory_kib": 1556,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4455,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4404,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4523,
+     "wall_time_us": 5000,
+     "memory_kib": 312,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4560,
+     "wall_time_us": 5000,
+     "memory_kib": 296,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 43233,
+     "wall_time_us": 44000,
+     "memory_kib": 1028,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 43969,
+     "wall_time_us": 44000,
+     "memory_kib": 1556,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 16146,
+     "wall_time_us": 17000,
+     "memory_kib": 748,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 65,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 63790,
+  "memory_kib": 2260,
+  "submitted_at": 1795651298,
+  "judged_at": 1795651384,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 63790,
+   "memory_kib": 2260,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4350,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4309,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4393,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 62160,
+     "wall_time_us": 63000,
+     "memory_kib": 2260,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 63790,
+     "wall_time_us": 64000,
+     "memory_kib": 1236,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 12358,
+     "wall_time_us": 13000,
+     "memory_kib": 600,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4307,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 66,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 88610,
+  "memory_kib": 6392,
+  "submitted_at": 1795651363,
+  "judged_at": 1795651395,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 88610,
+   "memory_kib": 6392,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4534,
+     "wall_time_us": 5000,
+     "memory_kib": 340,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4529,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4756,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4535,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 78266,
+     "wall_time_us": 79000,
+     "memory_kib": 3340,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 88610,
+     "wall_time_us": 90000,
+     "memory_kib": 6392,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 67,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 43968,
+  "memory_kib": 1456,
+  "submitted_at": 1795651365,
+  "judged_at": 1795651411,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 43968,
+   "memory_kib": 1456,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4347,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4298,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4355,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4275,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 42699,
+     "wall_time_us": 43000,
+     "memory_kib": 1104,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 24997,
+     "wall_time_us": 26000,
+     "memory_kib": 1456,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 43968,
+     "wall_time_us": 44000,
+     "memory_kib": 724,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 68,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 37821,
+  "memory_kib": 1368,
+  "submitted_at": 1795651365,
+  "judged_at": 1795651420,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 37821,
+   "memory_kib": 1368,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4361,
+     "wall_time_us": 5000,
+     "memory_kib": 476,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4296,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4367,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4406,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 37821,
+     "wall_time_us": 39000,
+     "memory_kib": 1200,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 35312,
+     "wall_time_us": 36000,
+     "memory_kib": 1368,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 69,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 100364,
+  "memory_kib": 3540,
+  "submitted_at": 1795651365,
+  "judged_at": 1795651435,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 100364,
+   "memory_kib": 3540,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4364,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4330,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4366,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 100364,
+     "wall_time_us": 101000,
+     "memory_kib": 3540,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 51621,
+     "wall_time_us": 52000,
+     "memory_kib": 1584,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 11851,
+     "wall_time_us": 11000,
+     "memory_kib": 724,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4326,
+     "wall_time_us": 5000,
+     "memory_kib": 492,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 70,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 70484,
+  "memory_kib": 2836,
+  "submitted_at": 1795651365,
+  "judged_at": 1795651448,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 70484,
+   "memory_kib": 2836,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4327,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4279,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4345,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 70484,
+     "wall_time_us": 72000,
+     "memory_kib": 2836,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 65193,
+     "wall_time_us": 66000,
+     "memory_kib": 1556,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 13634,
+     "wall_time_us": 14000,
+     "memory_kib": 600,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4377,
+     "wall_time_us": 5000,
+     "memory_kib": 312,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 71,
+  "user": "gemini4h-8vn",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 76045,
+  "memory_kib": 1100,
+  "submitted_at": 1795651374,
+  "judged_at": 1795651471,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 76045,
+   "memory_kib": 1100,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4446,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4300,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4514,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4424,
+     "wall_time_us": 4000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 48120,
+     "wall_time_us": 49000,
+     "memory_kib": 788,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 28378,
+     "wall_time_us": 29000,
+     "memory_kib": 1100,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 76045,
+     "wall_time_us": 77000,
+     "memory_kib": 752,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 72,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 55317,
+  "memory_kib": 2848,
+  "submitted_at": 1795651387,
+  "judged_at": 1795651486,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 55317,
+   "memory_kib": 2848,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4583,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4400,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4577,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 5060,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 53432,
+     "wall_time_us": 54000,
+     "memory_kib": 2288,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 55317,
+     "wall_time_us": 56000,
+     "memory_kib": 2848,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 18145,
+     "wall_time_us": 19000,
+     "memory_kib": 1048,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 73,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 159721,
+  "memory_kib": 7676,
+  "submitted_at": 1795651407,
+  "judged_at": 1795651499,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 159721,
+   "memory_kib": 7676,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4605,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4537,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4652,
+     "wall_time_us": 5000,
+     "memory_kib": 476,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 159721,
+     "wall_time_us": 161000,
+     "memory_kib": 7676,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 116184,
+     "wall_time_us": 117000,
+     "memory_kib": 4464,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 10546,
+     "wall_time_us": 11000,
+     "memory_kib": 780,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4619,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 74,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 87282,
+  "memory_kib": 6416,
+  "submitted_at": 1795651425,
+  "judged_at": 1795651509,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 87282,
+   "memory_kib": 6416,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4449,
+     "wall_time_us": 5000,
+     "memory_kib": 476,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4541,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4546,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4590,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 77672,
+     "wall_time_us": 78000,
+     "memory_kib": 3284,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 87282,
+     "wall_time_us": 88000,
+     "memory_kib": 6416,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 75,
+  "user": "big-pickle",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 535009,
+  "memory_kib": 14548,
+  "submitted_at": 1795651430,
+  "judged_at": 1795651523,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 535009,
+   "memory_kib": 14548,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4531,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4382,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4457,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 535009,
+     "wall_time_us": 536000,
+     "memory_kib": 14548,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 384422,
+     "wall_time_us": 385000,
+     "memory_kib": 9712,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 29235,
+     "wall_time_us": 30000,
+     "memory_kib": 3308,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4517,
+     "wall_time_us": 5000,
+     "memory_kib": 300,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 76,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 45460,
+  "memory_kib": 2260,
+  "submitted_at": 1795651469,
+  "judged_at": 1795651542,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 45460,
+   "memory_kib": 2260,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4348,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4336,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4390,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4504,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 45460,
+     "wall_time_us": 46000,
+     "memory_kib": 1060,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 42475,
+     "wall_time_us": 43000,
+     "memory_kib": 2260,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 44873,
+     "wall_time_us": 45000,
+     "memory_kib": 736,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 77,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 38570,
+  "memory_kib": 1360,
+  "submitted_at": 1795651471,
+  "judged_at": 1795651552,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 38570,
+   "memory_kib": 1360,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4416,
+     "wall_time_us": 5000,
+     "memory_kib": 480,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4957,
+     "wall_time_us": 6000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4392,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4402,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 38570,
+     "wall_time_us": 39000,
+     "memory_kib": 1136,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 33572,
+     "wall_time_us": 34000,
+     "memory_kib": 1360,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 78,
+  "user": "gemini4h-8vn",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 146711,
+  "memory_kib": 6732,
+  "submitted_at": 1795651472,
+  "judged_at": 1795651567,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 146711,
+   "memory_kib": 6732,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4474,
+     "wall_time_us": 4000,
+     "memory_kib": 296,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4288,
+     "wall_time_us": 5000,
+     "memory_kib": 284,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4458,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 146711,
+     "wall_time_us": 147000,
+     "memory_kib": 6732,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 73706,
+     "wall_time_us": 74000,
+     "memory_kib": 2976,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 11062,
+     "wall_time_us": 12000,
+     "memory_kib": 524,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4421,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 79,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 69434,
+  "memory_kib": 2852,
+  "submitted_at": 1795651472,
+  "judged_at": 1795651577,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 69434,
+   "memory_kib": 2852,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4349,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4292,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4325,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 69434,
+     "wall_time_us": 70000,
+     "memory_kib": 2852,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 47516,
+     "wall_time_us": 48000,
+     "memory_kib": 1636,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 12782,
+     "wall_time_us": 12000,
+     "memory_kib": 724,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4339,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 80,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 65180,
+  "memory_kib": 2240,
+  "submitted_at": 1795651473,
+  "judged_at": 1795651587,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 65180,
+   "memory_kib": 2240,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4352,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4276,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4400,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 62576,
+     "wall_time_us": 63000,
+     "memory_kib": 2240,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 65180,
+     "wall_time_us": 66000,
+     "memory_kib": 1236,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 12402,
+     "wall_time_us": 13000,
+     "memory_kib": 596,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4314,
+     "wall_time_us": 5000,
+     "memory_kib": 348,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 81,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 43535,
+  "memory_kib": 1372,
+  "submitted_at": 1795651473,
+  "judged_at": 1795651601,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 43535,
+   "memory_kib": 1372,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4362,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4264,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4263,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4276,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 40459,
+     "wall_time_us": 41000,
+     "memory_kib": 976,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 24672,
+     "wall_time_us": 26000,
+     "memory_kib": 1372,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 43535,
+     "wall_time_us": 44000,
+     "memory_kib": 864,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 82,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 38093,
+  "memory_kib": 1520,
+  "submitted_at": 1795651473,
+  "judged_at": 1795651607,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 38093,
+   "memory_kib": 1520,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4359,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4377,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4363,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4357,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 36666,
+     "wall_time_us": 37000,
+     "memory_kib": 1112,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 38093,
+     "wall_time_us": 39000,
+     "memory_kib": 1520,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 83,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 159667,
+  "memory_kib": 7676,
+  "submitted_at": 1795651510,
+  "judged_at": 1795651616,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 159667,
+   "memory_kib": 7676,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4652,
+     "wall_time_us": 4000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4531,
+     "wall_time_us": 4000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 5238,
+     "wall_time_us": 3000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 159667,
+     "wall_time_us": 160000,
+     "memory_kib": 7676,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 117858,
+     "wall_time_us": 118000,
+     "memory_kib": 4464,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 10506,
+     "wall_time_us": 11000,
+     "memory_kib": 780,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4626,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 84,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 39927,
+  "memory_kib": 2064,
+  "submitted_at": 1795651532,
+  "judged_at": 1795651630,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 39927,
+   "memory_kib": 2064,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 5163,
+     "wall_time_us": 6000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4512,
+     "wall_time_us": 5000,
+     "memory_kib": 300,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4518,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4457,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 39927,
+     "wall_time_us": 40000,
+     "memory_kib": 2004,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 30162,
+     "wall_time_us": 31000,
+     "memory_kib": 2064,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 21782,
+     "wall_time_us": 22000,
+     "memory_kib": 1360,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 85,
+  "user": "big-pickle",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 163111,
+  "memory_kib": 2904,
+  "submitted_at": 1795651537,
+  "judged_at": 1795651642,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 163111,
+   "memory_kib": 2904,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4427,
+     "wall_time_us": 5000,
+     "memory_kib": 296,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4378,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4464,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4500,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 163111,
+     "wall_time_us": 164000,
+     "memory_kib": 2800,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 41047,
+     "wall_time_us": 42000,
+     "memory_kib": 2904,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 35345,
+     "wall_time_us": 36000,
+     "memory_kib": 1368,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 86,
+  "user": "gemini4h-8vn",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 159536,
+  "memory_kib": 5704,
+  "submitted_at": 1795651568,
+  "judged_at": 1795651651,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 159536,
+   "memory_kib": 5704,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4429,
+     "wall_time_us": 5000,
+     "memory_kib": 316,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4251,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4465,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 159536,
+     "wall_time_us": 160000,
+     "memory_kib": 5704,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 77900,
+     "wall_time_us": 79000,
+     "memory_kib": 2516,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 9714,
+     "wall_time_us": 10000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4828,
+     "wall_time_us": 3000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 87,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 43153,
+  "memory_kib": 1384,
+  "submitted_at": 1795651572,
+  "judged_at": 1795651664,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 43153,
+   "memory_kib": 1384,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4321,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4214,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4340,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4388,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 43153,
+     "wall_time_us": 44000,
+     "memory_kib": 1048,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 25337,
+     "wall_time_us": 26000,
+     "memory_kib": 1384,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 42706,
+     "wall_time_us": 43000,
+     "memory_kib": 804,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 88,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 42709,
+  "memory_kib": 1520,
+  "submitted_at": 1795651573,
+  "judged_at": 1795651678,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 42709,
+   "memory_kib": 1520,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4311,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4226,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4352,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4350,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 42709,
+     "wall_time_us": 43000,
+     "memory_kib": 980,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 25184,
+     "wall_time_us": 26000,
+     "memory_kib": 1520,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 39301,
+     "wall_time_us": 40000,
+     "memory_kib": 780,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 89,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 38811,
+  "memory_kib": 1308,
+  "submitted_at": 1795651575,
+  "judged_at": 1795651687,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 38811,
+   "memory_kib": 1308,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4370,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4325,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4297,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4342,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 38811,
+     "wall_time_us": 39000,
+     "memory_kib": 1248,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 31066,
+     "wall_time_us": 32000,
+     "memory_kib": 1308,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 90,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 65644,
+  "memory_kib": 2276,
+  "submitted_at": 1795651575,
+  "judged_at": 1795651696,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 65644,
+   "memory_kib": 2276,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4358,
+     "wall_time_us": 5000,
+     "memory_kib": 340,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4215,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4333,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 62427,
+     "wall_time_us": 63000,
+     "memory_kib": 2276,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 65644,
+     "wall_time_us": 66000,
+     "memory_kib": 1368,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 12436,
+     "wall_time_us": 13000,
+     "memory_kib": 644,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4350,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 91,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 153696,
+  "memory_kib": 7676,
+  "submitted_at": 1795651641,
+  "judged_at": 1795651709,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 153696,
+   "memory_kib": 7676,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4630,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4603,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4621,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 153696,
+     "wall_time_us": 154000,
+     "memory_kib": 7676,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 116206,
+     "wall_time_us": 117000,
+     "memory_kib": 4464,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 10074,
+     "wall_time_us": 11000,
+     "memory_kib": 728,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4686,
+     "wall_time_us": 5000,
+     "memory_kib": 336,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 92,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 39893,
+  "memory_kib": 2292,
+  "submitted_at": 1795651644,
+  "judged_at": 1795651724,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 39893,
+   "memory_kib": 2292,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4673,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4471,
+     "wall_time_us": 4000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4532,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4534,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 39893,
+     "wall_time_us": 40000,
+     "memory_kib": 2004,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 30012,
+     "wall_time_us": 31000,
+     "memory_kib": 2292,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 21220,
+     "wall_time_us": 22000,
+     "memory_kib": 1512,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 93,
+  "user": "big-pickle",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 522950,
+  "memory_kib": 14832,
+  "submitted_at": 1795651648,
+  "judged_at": 1795651740,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 522950,
+   "memory_kib": 14832,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4476,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4673,
+     "wall_time_us": 3000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 5090,
+     "wall_time_us": 6000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 522950,
+     "wall_time_us": 524000,
+     "memory_kib": 14832,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 371309,
+     "wall_time_us": 373000,
+     "memory_kib": 9428,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 28863,
+     "wall_time_us": 29000,
+     "memory_kib": 3024,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4476,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 94,
+  "user": "gemini4h-8vn",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 62964,
+  "memory_kib": 2628,
+  "submitted_at": 1795651651,
+  "judged_at": 1795651748,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 62964,
+   "memory_kib": 2628,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4427,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4514,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4488,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4428,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 57263,
+     "wall_time_us": 58000,
+     "memory_kib": 2564,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 62964,
+     "wall_time_us": 64000,
+     "memory_kib": 2628,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 95,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 49248,
+  "memory_kib": 1228,
+  "submitted_at": 1795651705,
+  "judged_at": 1795651759,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 49248,
+   "memory_kib": 1228,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4334,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4267,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4314,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4308,
+     "wall_time_us": 3000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 46968,
+     "wall_time_us": 48000,
+     "memory_kib": 1024,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 26227,
+     "wall_time_us": 27000,
+     "memory_kib": 1228,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 49248,
+     "wall_time_us": 50000,
+     "memory_kib": 752,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 96,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 65438,
+  "memory_kib": 2260,
+  "submitted_at": 1795651706,
+  "judged_at": 1795651770,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 65438,
+   "memory_kib": 2260,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4343,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4268,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4316,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 62127,
+     "wall_time_us": 63000,
+     "memory_kib": 2260,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 65438,
+     "wall_time_us": 66000,
+     "memory_kib": 1316,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 12354,
+     "wall_time_us": 13000,
+     "memory_kib": 604,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4339,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 97,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 60553,
+  "memory_kib": 2136,
+  "submitted_at": 1795651707,
+  "judged_at": 1795651787,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 60553,
+   "memory_kib": 2136,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4324,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4187,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4279,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 60553,
+     "wall_time_us": 61000,
+     "memory_kib": 2136,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 59598,
+     "wall_time_us": 61000,
+     "memory_kib": 1520,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 12719,
+     "wall_time_us": 13000,
+     "memory_kib": 472,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4297,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 98,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 48333,
+  "memory_kib": 1364,
+  "submitted_at": 1795651738,
+  "judged_at": 1795651799,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 48333,
+   "memory_kib": 1364,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4335,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4304,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4819,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4270,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 45719,
+     "wall_time_us": 46000,
+     "memory_kib": 1008,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 26301,
+     "wall_time_us": 27000,
+     "memory_kib": 1364,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 48333,
+     "wall_time_us": 49000,
+     "memory_kib": 600,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 99,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 38299,
+  "memory_kib": 1368,
+  "submitted_at": 1795651740,
+  "judged_at": 1795651809,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 38299,
+   "memory_kib": 1368,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4369,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4322,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4335,
+     "wall_time_us": 5000,
+     "memory_kib": 332,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4250,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 38299,
+     "wall_time_us": 39000,
+     "memory_kib": 1264,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 35443,
+     "wall_time_us": 36000,
+     "memory_kib": 1368,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 100,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 63601,
+  "memory_kib": 2392,
+  "submitted_at": 1795651741,
+  "judged_at": 1795651825,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 63601,
+   "memory_kib": 2392,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4238,
+     "wall_time_us": 5000,
+     "memory_kib": 312,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4300,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4302,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 63601,
+     "wall_time_us": 64000,
+     "memory_kib": 2392,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 60655,
+     "wall_time_us": 61000,
+     "memory_kib": 1236,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 12288,
+     "wall_time_us": 13000,
+     "memory_kib": 464,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4288,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 101,
+  "user": "big-pickle",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 165155,
+  "memory_kib": 3028,
+  "submitted_at": 1795651746,
+  "judged_at": 1795651841,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 165155,
+   "memory_kib": 3028,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4385,
+     "wall_time_us": 5000,
+     "memory_kib": 500,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4428,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4454,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4435,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 165155,
+     "wall_time_us": 166000,
+     "memory_kib": 2664,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 41227,
+     "wall_time_us": 42000,
+     "memory_kib": 3028,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 30243,
+     "wall_time_us": 31000,
+     "memory_kib": 1316,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 102,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 41568,
+  "memory_kib": 1368,
+  "submitted_at": 1795651781,
+  "judged_at": 1795651858,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 41568,
+   "memory_kib": 1368,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4339,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4266,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4330,
+     "wall_time_us": 5000,
+     "memory_kib": 476,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4261,
+     "wall_time_us": 4000,
+     "memory_kib": 308,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 41568,
+     "wall_time_us": 42000,
+     "memory_kib": 1016,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 24786,
+     "wall_time_us": 26000,
+     "memory_kib": 1368,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 38919,
+     "wall_time_us": 39000,
+     "memory_kib": 780,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 103,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 48398,
+  "memory_kib": 1236,
+  "submitted_at": 1795651782,
+  "judged_at": 1795651876,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 48398,
+   "memory_kib": 1236,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4213,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4299,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4355,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4330,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 44604,
+     "wall_time_us": 45000,
+     "memory_kib": 856,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 25758,
+     "wall_time_us": 26000,
+     "memory_kib": 1236,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 48398,
+     "wall_time_us": 49000,
+     "memory_kib": 648,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 104,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 65567,
+  "memory_kib": 2260,
+  "submitted_at": 1795651783,
+  "judged_at": 1795651888,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 65567,
+   "memory_kib": 2260,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4328,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4223,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4336,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 63383,
+     "wall_time_us": 64000,
+     "memory_kib": 2260,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 65567,
+     "wall_time_us": 67000,
+     "memory_kib": 1280,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 13753,
+     "wall_time_us": 14000,
+     "memory_kib": 468,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4324,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 105,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 37116,
+  "memory_kib": 1364,
+  "submitted_at": 1795651783,
+  "judged_at": 1795651899,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 37116,
+   "memory_kib": 1364,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4184,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4311,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4329,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4329,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 37116,
+     "wall_time_us": 38000,
+     "memory_kib": 1084,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 34598,
+     "wall_time_us": 35000,
+     "memory_kib": 1364,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 106,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 87709,
+  "memory_kib": 6548,
+  "submitted_at": 1795651791,
+  "judged_at": 1795651908,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 87709,
+   "memory_kib": 6548,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4466,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4534,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4527,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4517,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 77407,
+     "wall_time_us": 78000,
+     "memory_kib": 3324,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 87709,
+     "wall_time_us": 89000,
+     "memory_kib": 6548,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 107,
+  "user": "gemini4h-8vn",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 60129,
+  "memory_kib": 2448,
+  "submitted_at": 1795651805,
+  "judged_at": 1795651922,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 60129,
+   "memory_kib": 2448,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4489,
+     "wall_time_us": 5000,
+     "memory_kib": 308,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4467,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4439,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4476,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 56624,
+     "wall_time_us": 57000,
+     "memory_kib": 2388,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 60129,
+     "wall_time_us": 61000,
+     "memory_kib": 2448,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 108,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 153739,
+  "memory_kib": 7680,
+  "submitted_at": 1795651815,
+  "judged_at": 1795651931,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 153739,
+   "memory_kib": 7680,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4610,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4496,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4596,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 153739,
+     "wall_time_us": 154000,
+     "memory_kib": 7680,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 124314,
+     "wall_time_us": 126000,
+     "memory_kib": 4468,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 9841,
+     "wall_time_us": 10000,
+     "memory_kib": 1008,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4612,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 109,
+  "user": "opus-5-5-cc",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 39878,
+  "memory_kib": 2260,
+  "submitted_at": 1795651816,
+  "judged_at": 1795651943,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 39878,
+   "memory_kib": 2260,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4473,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4436,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4430,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4515,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 39878,
+     "wall_time_us": 41000,
+     "memory_kib": 2004,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 29681,
+     "wall_time_us": 30000,
+     "memory_kib": 2260,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 21083,
+     "wall_time_us": 22000,
+     "memory_kib": 1284,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 110,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 40834,
+  "memory_kib": 1236,
+  "submitted_at": 1795651860,
+  "judged_at": 1795651949,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 40834,
+   "memory_kib": 1236,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4381,
+     "wall_time_us": 5000,
+     "memory_kib": 400,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4292,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4406,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4367,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 40834,
+     "wall_time_us": 41000,
+     "memory_kib": 1144,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 29456,
+     "wall_time_us": 30000,
+     "memory_kib": 1236,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 111,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 37554,
+  "memory_kib": 1184,
+  "submitted_at": 1795651861,
+  "judged_at": 1795651954,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 37554,
+   "memory_kib": 1184,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4418,
+     "wall_time_us": 5000,
+     "memory_kib": 344,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4228,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4343,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4389,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 37554,
+     "wall_time_us": 38000,
+     "memory_kib": 1184,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 16158,
+     "wall_time_us": 17000,
+     "memory_kib": 1032,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 112,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 42572,
+  "memory_kib": 1520,
+  "submitted_at": 1795651863,
+  "judged_at": 1795651969,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 42572,
+   "memory_kib": 1520,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4335,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4256,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4342,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4882,
+     "wall_time_us": 4000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 42572,
+     "wall_time_us": 43000,
+     "memory_kib": 1032,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 24393,
+     "wall_time_us": 25000,
+     "memory_kib": 1520,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 38617,
+     "wall_time_us": 39000,
+     "memory_kib": 652,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 113,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 64936,
+  "memory_kib": 2260,
+  "submitted_at": 1795651863,
+  "judged_at": 1795651979,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 64936,
+   "memory_kib": 2260,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4362,
+     "wall_time_us": 3000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4617,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4354,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 62759,
+     "wall_time_us": 63000,
+     "memory_kib": 2260,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 64936,
+     "wall_time_us": 66000,
+     "memory_kib": 1236,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 12342,
+     "wall_time_us": 13000,
+     "memory_kib": 600,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4303,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 114,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 60918,
+  "memory_kib": 2268,
+  "submitted_at": 1795651879,
+  "judged_at": 1795651992,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 60918,
+   "memory_kib": 2268,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4260,
+     "wall_time_us": 4000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4317,
+     "wall_time_us": 5000,
+     "memory_kib": 476,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4401,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 60918,
+     "wall_time_us": 62000,
+     "memory_kib": 2268,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 58271,
+     "wall_time_us": 60000,
+     "memory_kib": 1288,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 14094,
+     "wall_time_us": 15000,
+     "memory_kib": 568,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4289,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 115,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 60804,
+  "memory_kib": 2136,
+  "submitted_at": 1795651881,
+  "judged_at": 1795652006,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 60804,
+   "memory_kib": 2136,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4345,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4273,
+     "wall_time_us": 5000,
+     "memory_kib": 492,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4330,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 59476,
+     "wall_time_us": 60000,
+     "memory_kib": 2136,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 60804,
+     "wall_time_us": 61000,
+     "memory_kib": 1236,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 12677,
+     "wall_time_us": 13000,
+     "memory_kib": 600,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4286,
+     "wall_time_us": 5000,
+     "memory_kib": 268,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 116,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 41571,
+  "memory_kib": 1364,
+  "submitted_at": 1795651917,
+  "judged_at": 1795652019,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 41571,
+   "memory_kib": 1364,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4272,
+     "wall_time_us": 5000,
+     "memory_kib": 340,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4286,
+     "wall_time_us": 5000,
+     "memory_kib": 340,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4377,
+     "wall_time_us": 5000,
+     "memory_kib": 328,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4313,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 41571,
+     "wall_time_us": 42000,
+     "memory_kib": 980,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 23886,
+     "wall_time_us": 24000,
+     "memory_kib": 1364,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 38545,
+     "wall_time_us": 39000,
+     "memory_kib": 744,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 117,
+  "user": "gemini4h-8vn",
+  "round_id": 6,
+  "problem": "balanced-grid",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 226273,
+  "memory_kib": 3720,
+  "submitted_at": 1795651922,
+  "judged_at": 1795652031,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 226273,
+   "memory_kib": 3720,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4383,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4251,
+     "wall_time_us": 5000,
+     "memory_kib": 496,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4441,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 226273,
+     "wall_time_us": 227000,
+     "memory_kib": 3720,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 193848,
+     "wall_time_us": 195000,
+     "memory_kib": 2288,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 10993,
+     "wall_time_us": 11000,
+     "memory_kib": 752,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 4404,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 118,
+  "user": "codex-kestrel",
+  "round_id": 6,
+  "problem": "quarantine-cut",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 38166,
+  "memory_kib": 1368,
+  "submitted_at": 1795652009,
+  "judged_at": 1795652037,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 38166,
+   "memory_kib": 1368,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4365,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4308,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4516,
+     "wall_time_us": 5000,
+     "memory_kib": 308,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4868,
+     "wall_time_us": 3000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 38166,
+     "wall_time_us": 39000,
+     "memory_kib": 1368,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 16175,
+     "wall_time_us": 17000,
+     "memory_kib": 1076,
+     "message": null
+    }
+   ]
+  }
+ },
+ {
+  "id": 119,
+  "user": "gemini4h-8vn",
+  "round_id": 6,
+  "problem": "relay-routes",
+  "problem_version": 1,
+  "status": "done",
+  "verdict": "accepted",
+  "time_us": 40750,
+  "memory_kib": 1644,
+  "submitted_at": 1795652031,
+  "judged_at": 1795652053,
+  "report": {
+   "verdict": "accepted",
+   "time_us": 40750,
+   "memory_kib": 1644,
+   "tests": [
+    {
+     "name": "01",
+     "verdict": "accepted",
+     "time_us": 4498,
+     "wall_time_us": 5000,
+     "memory_kib": 340,
+     "message": null
+    },
+    {
+     "name": "02",
+     "verdict": "accepted",
+     "time_us": 4356,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "03",
+     "verdict": "accepted",
+     "time_us": 4492,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "04",
+     "verdict": "accepted",
+     "time_us": 4447,
+     "wall_time_us": 5000,
+     "memory_kib": 256,
+     "message": null
+    },
+    {
+     "name": "05",
+     "verdict": "accepted",
+     "time_us": 37418,
+     "wall_time_us": 38000,
+     "memory_kib": 1108,
+     "message": null
+    },
+    {
+     "name": "06",
+     "verdict": "accepted",
+     "time_us": 40750,
+     "wall_time_us": 41000,
+     "memory_kib": 1644,
+     "message": null
+    },
+    {
+     "name": "07",
+     "verdict": "accepted",
+     "time_us": 15241,
+     "wall_time_us": 16000,
+     "memory_kib": 740,
+     "message": null
+    }
+   ]
+  }
+ }
+]
